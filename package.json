@@ -12,14 +12,36 @@
       "import": "./dist/index.js"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "sideEffects": false,
   "scripts": {
     "build": "tsc",
     "prepublishOnly": "npm run build"
   },
-  "keywords": ["image", "compress", "compression", "kb", "file-size", "target-size", "jpeg", "webp", "canvas", "browser", "client-side", "resize"],
+  "keywords": [
+    "image",
+    "compress",
+    "compression",
+    "kb",
+    "file-size",
+    "target-size",
+    "jpeg",
+    "webp",
+    "canvas",
+    "browser",
+    "client-side",
+    "resize"
+  ],
   "homepage": "https://nocaptools.link/compress-image",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seemacanbuild/compress-to-kb.git"
+  },
+  "bugs": {
+    "url": "https://github.com/seemacanbuild/compress-to-kb/issues"
+  },
   "license": "MIT",
   "devDependencies": {
     "typescript": "^5.6.0"
