@@ -1,0 +1,27 @@
+{
+  "name": "compress-to-kb",
+  "version": "1.0.0",
+  "description": "Compress an image to an exact file size (e.g. 50 KB) in the browser. Zero dependencies, nothing uploaded.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["image", "compress", "compression", "kb", "file-size", "target-size", "jpeg", "webp", "canvas", "browser", "client-side", "resize"],
+  "homepage": "https://nocaptools.link/compress-image",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
