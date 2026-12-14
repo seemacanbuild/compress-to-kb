@@ -8,7 +8,7 @@ Compress an image to fit under an exact file size, like **50 KB**, **100 KB** or
 
 Useful for upload forms with strict limits: exam and job applications, visa and passport portals, profile pictures, CMS uploads.
 
-**Live tool:** [nocaptools.link/compress-image](https://nocaptools.link/compress-image) uses this approach, with batch mode and HEIC support.
+**Try it:** [live demo](https://seemacanbuild.github.io/compress-to-kb/demo/) · **Full tool:** [nocaptools.link/compress-image](https://nocaptools.link/compress-image) uses this approach, with batch mode and HEIC support.
 
 ## Install
 
