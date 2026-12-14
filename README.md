@@ -1,5 +1,7 @@
 # compress-to-kb
 
+[![npm](https://img.shields.io/npm/v/compress-to-kb)](https://www.npmjs.com/package/compress-to-kb) [![bundle size](https://img.shields.io/bundlephobia/minzip/compress-to-kb)](https://bundlephobia.com/package/compress-to-kb) [![license](https://img.shields.io/npm/l/compress-to-kb)](LICENSE)
+
 Compress an image to fit under an exact file size, like **50 KB**, **100 KB** or **1 MB**, right in the browser.
 
 - **Zero dependencies.** About 140 lines of TypeScript on top of the browser's own canvas.
@@ -14,6 +16,14 @@ Useful for upload forms with strict limits: exam and job applications, visa and 
 
 ```sh
 npm install compress-to-kb
+```
+
+Or without a build step, straight from a CDN:
+
+```html
+<script type="module">
+  import { compressToKB } from "https://cdn.jsdelivr.net/npm/compress-to-kb@1/dist/index.js";
+</script>
 ```
 
 ## Usage
